@@ -46,3 +46,7 @@ python 1.py
 ## 说明
 
 本项目的数学框架与核心逻辑由本人设计，部分 Python 语法细节在 AI 工具辅助下完成。
+
+##Git Learning Log
+
+- 2026-12-21: Practiced Git status, log and repository synchronization.
